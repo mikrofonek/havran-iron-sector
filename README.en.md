@@ -13,7 +13,7 @@ During HAVRAN's development, I also used external skill collections for the AI a
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — development instructions for building games with AI.
 - [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) — instructions for programming, code review and testing; the [version 4.8 review](docs/vyvoj/havran-revize-skills-v48.md) documents specific usage in Czech.
 
-These skills were used when working with the AI assistant. The game itself runs on custom JavaScript and WebGL. [How I worked with AI](docs/DEVELOPMENT.en.md).
+These skills were used when working with the AI assistant. The game itself runs on custom JavaScript and WebGL. [How I worked with AI](docs/DEVELOPMENT.en.md). [Edited development brief for AI](docs/vyvoj/zadani.en.md).
 
 ![Actual HAVRAN 5.3 gameplay](media/havran-5-3-arena.png)
 

@@ -13,7 +13,7 @@ Při vývoji HAVRANA jsem používal také externí sbírky skills pro AI asiste
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — sbírka vývojových instrukcí pro tvorbu her s AI.
 - [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) — sbírka instrukcí pro programování, revize kódu a testování; konkrétní použití popisuje [revize 4.8](docs/vyvoj/havran-revize-skills-v48.md).
 
-Skills sloužily při práci s AI asistentem. Samotná hra běží ve vlastním JavaScriptu a WebGL. [Jak jsem pracoval s AI](docs/vyvoj/POSTUP.md).
+Skills sloužily při práci s AI asistentem. Samotná hra běží ve vlastním JavaScriptu a WebGL. [Jak jsem pracoval s AI](docs/vyvoj/POSTUP.md). [Redakčně upravené zadání pro AI](docs/vyvoj/moje-zadani.md).
 
 ![Skutečný snímek hry HAVRAN 5.3](media/havran-5-3-arena.png)
 
