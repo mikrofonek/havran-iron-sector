@@ -6,6 +6,15 @@
 
 Projekt vznikal iterativním vývojem s AI a ověřováním herních funkcí. Veřejná dokumentace popisuje technické řešení, vydání a metodiku testování.
 
+## Použité AI skills
+
+Při vývoji HAVRANA jsem používal také externí sbírky skills pro AI asistenta:
+
+- [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — sbírka vývojových instrukcí pro tvorbu her s AI.
+- [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) — sbírka instrukcí pro programování, revize kódu a testování; konkrétní použití popisuje [revize 4.8](docs/vyvoj/havran-revize-skills-v48.md).
+
+Skills sloužily při práci s AI asistentem. Samotná hra běží ve vlastním JavaScriptu a WebGL. [Jak jsem pracoval s AI](docs/vyvoj/POSTUP.md).
+
 ![Skutečný snímek hry HAVRAN 5.3](media/havran-5-3-arena.png)
 
 **[Stáhnout vydání 5.3](https://github.com/mikrofonek/havran-iron-sector/releases/tag/v5.3.0)** · **[Návod pro hráče](docs/HRANI.md)** · **[Jak hra vznikala](docs/vyvoj/POSTUP.md)**

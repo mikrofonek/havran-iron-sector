@@ -6,6 +6,15 @@ A Czech-language story-driven 3D shooter developed iteratively with AI. Play Vik
 
 The game was developed iteratively with AI-assisted implementation and automated verification. Public documentation covers the technical design, releases and testing methodology. The game interface and narrative are in Czech.
 
+## AI skills used
+
+During HAVRAN's development, I also used external skill collections for the AI assistant:
+
+- [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — development instructions for building games with AI.
+- [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) — instructions for programming, code review and testing; the [version 4.8 review](docs/vyvoj/havran-revize-skills-v48.md) documents specific usage in Czech.
+
+These skills were used when working with the AI assistant. The game itself runs on custom JavaScript and WebGL. [How I worked with AI](docs/DEVELOPMENT.en.md).
+
 ![Actual HAVRAN 5.3 gameplay](media/havran-5-3-arena.png)
 
 **[Download version 5.3](https://github.com/mikrofonek/havran-iron-sector/releases/tag/v5.3.0)** · **[Player guide](docs/PLAYING.en.md)** · **[Development and testing](docs/DEVELOPMENT.en.md)**
