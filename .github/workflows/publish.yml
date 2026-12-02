@@ -15,16 +15,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - name: Establish clean public history
-        run: |
-          if ! git cat-file -p HEAD | grep -q '^parent '; then exit 0; fi
-          previous=$(git rev-parse HEAD)
-          tag_before=$(git ls-remote origin refs/tags/v5.3.0 | cut -f1)
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          clean_root=$(git commit-tree HEAD^{tree} -m 'Publish HAVRAN 5.3 game and documentation')
-          git push --atomic --force-with-lease=refs/heads/main:"$previous" --force-with-lease=refs/tags/v5.3.0:"$tag_before" origin "$clean_root:refs/heads/main" "$clean_root:refs/tags/v5.3.0"
-          git checkout --detach "$clean_root"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
