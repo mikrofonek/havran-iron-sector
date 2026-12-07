@@ -25,6 +25,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/package_release.py
+          python3 scripts/test_package_release.py --dist dist
           git archive --format=tar HEAD | xz -6 > dist/havran-5-3-source.tar.xz
           (cd dist && sha256sum havran-5-3-source.tar.xz >> SHA256SUMS.txt)
           gh release upload v5.3.0 dist/*.zip dist/*.tar.xz dist/SHA256SUMS.txt --clobber
